@@ -1,0 +1,32 @@
+# ---- build artifacts ----
+*.so
+*.o
+build/
+dist/
+*.egg-info/
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+venv/
+.venv/
+
+# ---- data & runs & docs ----
+data/
+docs/
+workdir*/
+hf_export/
+*.npz
+*.log
+
+# ---- notebooks output ----
+.ipynb_checkpoints/
+
+# ---- 本地模型产物 ----
+model/
+
+# other
+.github/
+.screenshots/

@@ -1,0 +1,17 @@
+# 测试 / 开发环境（项目内 .venv）
+#   make venv
+# 等价于：
+#   python3 -m venv .venv
+#   .venv/bin/python -m pip install -U pip
+#   .venv/bin/python -m pip install -r requirements.txt
+numpy>=1.24,<3
+pytest>=8.0
+pybind11==3.1.0
+
+# 脚本：BPE 词表（scripts/generate.py / evaluate.py）与 BLEU
+tokenizers>=0.15
+sacrebleu>=2.4
+
+# 差分对账用（可选，手动跑对账脚本时才需要）。CPU 版即可：
+#   .venv/bin/python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+# torch>=2.0
